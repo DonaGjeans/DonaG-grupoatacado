@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dona G Jeans Plus Size</title>
+  <style>
+    :root{
+      --rosa:#b0438f;
+      --rosa-escuro:#912f74;
+      --preto:#111111;
+      --cinza:#6b7280;
+      --claro:#fff7fc;
+      --branco:#ffffff;
+      --sombra:0 10px 30px rgba(0,0,0,.08);
+      --raio:22px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Arial, Helvetica, sans-serif;
+      background:#ffffff;
+      color:var(--preto);
+      line-height:1.5;
+    }
+    img,video{max-width:100%;display:block}
+    a{text-decoration:none}
+    .container{
+      width:min(1120px, 92%);
+      margin:0 auto;
+    }
+    .hero{
+      background:linear-gradient(180deg, #fff6fc 0%, #ffffff 100%);
+      padding:28px 0 48px;
+    }
+    .topbar{
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      margin-bottom:26px;
+    }
+    .logo{
+      width:170px;
+      max-width:52vw;
+      border-radius:16px;
+      box-shadow:var(--sombra);
+    }
+    .hero-box{
+      display:grid;
+      grid-template-columns:1.05fr .95fr;
+      gap:32px;
+      align-items:center;
+    }
+    .eyebrow{
+      display:inline-block;
+      background:#f8d9ef;
+      color:var(--rosa-escuro);
+      padding:9px 14px;
+      border-radius:999px;
+      font-size:14px;
+      font-weight:700;
+      margin-bottom:16px;
+    }
+    h1{
+      font-size:clamp(32px, 5vw, 56px);
+      line-height:1.05;
+      margin:0 0 16px;
+      letter-spacing:-1px;
+    }
+    .hero p{
+      font-size:18px;
+      color:#333;
+      margin:0 0 14px;
+    }
+    .hero-list{
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:10px;
+      margin:22px 0 28px;
+      padding:0;
+      list-style:none;
+    }
+    .hero-list li{
+      background:var(--branco);
+      border:1px solid #f0d8e9;
+      border-radius:16px;
+      padding:12px 14px;
+      font-weight:700;
+      box-shadow:var(--sombra);
+    }
+    .cta-row{
+      display:flex;
+      flex-wrap:wrap;
+      gap:14px;
+      margin-top:18px;
+    }
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      padding:16px 26px;
+      border-radius:999px;
+      font-weight:800;
+      font-size:16px;
+      transition:.2s ease;
+      text-align:center;
+    }
+    .btn-primary{
+      background:var(--rosa);
+      color:#fff;
+      box-shadow:0 12px 24px rgba(176,67,143,.24);
+    }
+    .btn-primary:hover{
+      transform:translateY(-2px);
+      background:var(--rosa-escuro);
+    }
+    .btn-outline{
+      border:2px solid var(--rosa);
+      color:var(--rosa-escuro);
+      background:#fff;
+    }
+    .hero-media{
+      background:#fff;
+      border-radius:30px;
+      padding:16px;
+      box-shadow:var(--sombra);
+    }
+    .hero-video{
+      width:100%;
+      border-radius:20px;
+      background:#000;
+      min-height:260px;
+      object-fit:cover;
+    }
+    section{
+      padding:64px 0;
+    }
+    .section-head{
+      text-align:center;
+      margin-bottom:30px;
+    }
+    .section-head h2{
+      font-size:clamp(28px,4vw,42px);
+      margin:0 0 10px;
+    }
+    .section-head p{
+      margin:0 auto;
+      max-width:760px;
+      color:var(--cinza);
+      font-size:17px;
+    }
+    .cards-3{
+      display:grid;
+      grid-template-columns:repeat(3, minmax(0,1fr));
+      gap:20px;
+    }
+    .benefit-card{
+      background:#fff;
+      border-radius:var(--raio);
+      padding:24px;
+      box-shadow:var(--sombra);
+      border:1px solid #f4e3ee;
+    }
+    .benefit-card h3{
+      margin:0 0 10px;
+      font-size:20px;
+    }
+    .benefit-card p{
+      margin:0;
+      color:var(--cinza);
+    }
+    .product{
+      background:var(--claro);
+    }
+    .video-grid{
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:18px;
+    }
+    .video-grid video{
+      aspect-ratio:9/16;
+      border-radius:22px;
+      background:#000;
+      box-shadow:var(--sombra);
+      object-fit:cover;
+      width:100%;
+    }
+    .proof-grid{
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:18px;
+    }
+    .proof-grid img{
+      border-radius:22px;
+      box-shadow:var(--sombra);
+      background:#f5f5f5;
+      aspect-ratio:9/16;
+      object-fit:cover;
+      width:100%;
+    }
+    .faq-wrap{
+      display:grid;
+      gap:14px;
+      max-width:920px;
+      margin:0 auto;
+    }
+    details{
+      background:#fff;
+      border:1px solid #f0d8e9;
+      border-radius:18px;
+      padding:18px 20px;
+      box-shadow:var(--sombra);
+    }
+    summary{
+      cursor:pointer;
+      font-weight:800;
+      font-size:18px;
+      list-style:none;
+    }
+    summary::-webkit-details-marker{display:none}
+    details p{
+      margin:12px 0 0;
+      color:var(--cinza);
+    }
+    .about{
+      background:linear-gradient(180deg, #fff 0%, #fff6fc 100%);
+    }
+    .about-box{
+      display:grid;
+      grid-template-columns:.9fr 1.1fr;
+      gap:26px;
+      align-items:center;
+      background:#fff;
+      border-radius:30px;
+      padding:30px;
+      box-shadow:var(--sombra);
+      border:1px solid #f0d8e9;
+    }
+    .about-stats{
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:14px;
+    }
+    .stat{
+      background:#fff6fc;
+      border-radius:22px;
+      padding:24px 18px;
+      text-align:center;
+      border:1px solid #f3dcea;
+    }
+    .stat strong{
+      display:block;
+      font-size:30px;
+      color:var(--rosa-escuro);
+    }
+    .stat span{
+      color:var(--cinza);
+      font-size:14px;
+    }
+    .about-copy h2{
+      margin:0 0 14px;
+      font-size:36px;
+    }
+    .about-copy p{
+      margin:0 0 14px;
+      color:#4b5563;
+      font-size:17px;
+    }
+    .final-cta{
+      text-align:center;
+      padding:72px 0 86px;
+      background:var(--preto);
+      color:#fff;
+    }
+    .final-cta h2{
+      font-size:clamp(30px,4vw,46px);
+      margin:0 0 14px;
+    }
+    .final-cta p{
+      max-width:760px;
+      margin:0 auto 26px;
+      color:#ddd;
+      font-size:18px;
+    }
+    footer{
+      text-align:center;
+      padding:24px 0 34px;
+      background:#0b0b0b;
+      color:#d1d5db;
+      font-size:14px;
+    }
+    .whats-fixed{
+      position:fixed;
+      right:18px;
+      bottom:18px;
+      z-index:999;
+      background:#25D366;
+      color:#fff;
+      padding:14px 18px;
+      border-radius:999px;
+      font-weight:800;
+      box-shadow:0 10px 25px rgba(37,211,102,.35);
+    }
+    @media (max-width: 980px){
+      .hero-box,.about-box{grid-template-columns:1fr}
+      .cards-3,.video-grid,.proof-grid{grid-template-columns:1fr}
+    }
+    @media (max-width: 640px){
+      .hero{padding-top:20px}
+      .hero-list{grid-template-columns:1fr}
+      .about-stats{grid-template-columns:1fr}
+      .btn{width:100%}
+      .whats-fixed{left:14px;right:14px;text-align:center}
+      .about-box,.benefit-card{padding:20px}
+    }
+  </style>
+</head>
+<body>
+
+  <a class="whats-fixed" href="https://wa.me/5585991401034?text=Oi!%20Vi%20o%20an%C3%BAncio%20e%20quero%20conhecer%20os%20jeans%20da%20Dona%20G" target="_blank">Falar no WhatsApp</a>
+
+  <header class="hero">
+    <div class="container">
+      <div class="topbar">
+        <img class="logo" src="../logo-dona-g.jpg" alt="Logo Dona G" />
+      </div>
+
+      <div class="hero-box">
+        <div>
+          <span class="eyebrow">Jeans plus size premium direto da fábrica</span>
+          <h1>Fale com a Dona G no WhatsApp e encontre o jeans plus size ideal para você.</h1>
+          <p>Modelagens que valorizam o corpo da mulher, com conforto, caimento e estilo. Trabalhamos com <strong>pedal, pedalete e calça jeans</strong> nos tamanhos <strong>44 ao 50</strong>.</p>
+          <p>Chame no WhatsApp, diga se é para você ou para revender e receba o catálogo com os preços na hora.</p>
+
+          <ul class="hero-list">
+            <li>✔ Tamanhos do 44 ao 50</li>
+            <li>✔ Atacado e varejo</li>
+            <li>✔ Jeans premium</li>
+            <li>✔ Envio para todo Brasil</li>
+          </ul>
+
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://wa.me/5585991401034?text=Oi!%20Vi%20o%20an%C3%BAncio%20e%20quero%20conhecer%20os%20jeans%20da%20Dona%20G" target="_blank">Quero falar no WhatsApp</a>
+            <a class="btn btn-outline" href="#produtos">Ver modelos</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <video class="hero-video" controls playsinline preload="metadata" poster="../hero-capa.jpg">
+            <source src="../video-principal.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <h2>Por que tanta mulher compra com a Dona G?</h2>
+        <p>Aqui você encontra jeans plus size que une qualidade, beleza e preço acessível. Tudo pensado para valorizar as curvas da mulher com muito mais segurança e estilo.</p>
+      </div>
+
+      <div class="cards-3">
+        <div class="benefit-card">
+          <h3>Modelagem que valoriza</h3>
+          <p>Peças feitas para vestir bem de verdade, modelando o corpo com conforto e caimento bonito.</p>
+        </div>
+        <div class="benefit-card">
+          <h3>Peças atuais e femininas</h3>
+          <p>Jeans na moda, bonitos e pensados para a mulher plus que gosta de se sentir linda.</p>
+        </div>
+        <div class="benefit-card">
+          <h3>Atendimento pelo WhatsApp</h3>
+          <p>Você tira suas dúvidas, recebe o catálogo e faz o pedido direto com a gente, sem complicação.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="produtos" class="product">
+    <div class="container">
+      <div class="section-head">
+        <h2>Conheça alguns dos nossos modelos</h2>
+      </div>
+
+      <div style="background:#fff; border-radius:30px; padding:24px; box-shadow:var(--sombra); border:1px solid #f3dcea; overflow:hidden;">
+        <div style="display:flex; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:8px;">
+
+          <img src="foto-1.jpg" loading="lazy" decoding="async" style="flex:0 0 86%;width:86%;scroll-snap-align:center;aspect-ratio:3/4;object-fit:cover;border-radius:20px;box-shadow:var(--sombra);" alt="Jeans Dona G 1">
+          <img src="foto-2.jpg" loading="lazy" decoding="async" style="flex:0 0 86%;width:86%;scroll-snap-align:center;aspect-ratio:3/4;object-fit:cover;border-radius:20px;box-shadow:var(--sombra);" alt="Jeans Dona G 2">
+          <img src="foto-3.jpg" loading="lazy" decoding="async" style="flex:0 0 86%;width:86%;scroll-snap-align:center;aspect-ratio:3/4;object-fit:cover;border-radius:20px;box-shadow:var(--sombra);" alt="Jeans Dona G 3">
+          <img src="foto-4.jpg" loading="lazy" decoding="async" style="flex:0 0 86%;width:86%;scroll-snap-align:center;aspect-ratio:3/4;object-fit:cover;border-radius:20px;box-shadow:var(--sombra);" alt="Jeans Dona G 4">
+          <img src="foto-5.jpg" loading="lazy" decoding="async" style="flex:0 0 86%;width:86%;scroll-snap-align:center;aspect-ratio:3/4;object-fit:cover;border-radius:20px;box-shadow:var(--sombra);" alt="Jeans Dona G 5">
+          <img src="foto-6.jpg" loading="lazy" decoding="async" style="flex:0 0 86%;width:86%;scroll-snap-align:center;aspect-ratio:3/4;object-fit:cover;border-radius:20px;box-shadow:var(--sombra);" alt="Jeans Dona G 6">
+          <img src="foto-7.jpg" loading="lazy" decoding="async" style="flex:0 0 86%;width:86%;scroll-snap-align:center;aspect-ratio:3/4;object-fit:cover;border-radius:20px;box-shadow:var(--sombra);" alt="Jeans Dona G 7">
+          <img src="foto-8.jpg" loading="lazy" decoding="async" style="flex:0 0 86%;width:86%;scroll-snap-align:center;aspect-ratio:3/4;object-fit:cover;border-radius:20px;box-shadow:var(--sombra);" alt="Jeans Dona G 8">
+          <img src="foto-9.jpg" loading="lazy" decoding="async" style="flex:0 0 86%;width:86%;scroll-snap-align:center;aspect-ratio:3/4;object-fit:cover;border-radius:20px;box-shadow:var(--sombra);" alt="Jeans Dona G 9">
+          <img src="foto-10.jpg" loading="lazy" decoding="async" style="flex:0 0 86%;width:86%;scroll-snap-align:center;aspect-ratio:3/4;object-fit:cover;border-radius:20px;box-shadow:var(--sombra);" alt="Jeans Dona G 10">
+          <img src="foto-11.jpg" loading="lazy" decoding="async" style="flex:0 0 86%;width:86%;scroll-snap-align:center;aspect-ratio:3/4;object-fit:cover;border-radius:20px;box-shadow:var(--sombra);" alt="Jeans Dona G 11">
+
+        </div>
+
+        <div class="cta-row" style="justify-content:center; margin-top:22px;">
+          <p style="text-align:center;font-size:18px;font-weight:600;color:#444;margin-bottom:12px;">
+            Fale agora com um de nossos consultores e solicite o catálogo.
+          </p>
+          <a class="btn btn-primary" href="https://wa.me/5585991401034?text=Oi!%20Vi%20o%20an%C3%BAncio%20e%20quero%20conhecer%20os%20jeans%20da%20Dona%20G" target="_blank">Solicitar catálogo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <h2>Clientes reais, resultados reais</h2>
+      </div>
+
+      <div class="video-grid">
+        <video controls playsinline preload="none" poster="../capa-cliente-1.jpg">
+          <source src="../video-cliente-1.mp4" type="video/mp4">
+        </video>
+
+        <video controls playsinline preload="none" poster="../capa-cliente-2.jpg">
+          <source src="../video-cliente-2.mp4" type="video/mp4">
+        </video>
+
+        <video controls playsinline preload="none" poster="../capa-cliente-3.jpg">
+          <source src="../video-cliente-3.mp4" type="video/mp4">
+        </video>
+      </div>
+
+      <div class="cta-row" style="justify-content:center; margin-top:26px;">
+        <a class="btn btn-primary" href="https://wa.me/5585991401034?text=Oi!%20Vi%20o%20an%C3%BAncio%20e%20quero%20conhecer%20os%20jeans%20da%20Dona%20G" target="_blank">Falar no WhatsApp agora</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="product">
+    <div class="container">
+      <div class="section-head">
+        <h2>O que nossas clientes dizem</h2>
+        <p>Prints reais de clientes elogiando qualidade, atendimento e o caimento das peças da Dona G.</p>
+      </div>
+
+      <div class="proof-grid">
+        <img src="../depoimento-1.jpg" loading="lazy" decoding="async" alt="Depoimento cliente 1" />
+        <img src="../depoimento-2.jpg" loading="lazy" decoding="async" alt="Depoimento cliente 2" />
+        <img src="../depoimento-3.jpg" loading="lazy" decoding="async" alt="Depoimento cliente 3" />
+        <img src="../depoimento-4.jpg" loading="lazy" decoding="async" alt="Depoimento cliente 4" />
+        <img src="../depoimento-5.jpg" loading="lazy" decoding="async" alt="Depoimento cliente 5" />
+        <img src="../depoimento-6.jpg" loading="lazy" decoding="async" style="aspect-ratio:auto;height:auto" alt="Depoimento cliente 6" />
+      </div>
+
+      <div class="cta-row" style="justify-content:center; margin-top:26px;">
+        <a class="btn btn-primary" href="https://wa.me/5585991401034?text=Oi!%20Vi%20o%20an%C3%BAncio%20e%20quero%20conhecer%20os%20jeans%20da%20Dona%20G" target="_blank">Quero comprar também</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <h2>Dúvidas frequentes</h2>
+        <p>Tudo que você precisa saber antes de fazer o seu pedido.</p>
+      </div>
+
+      <div class="faq-wrap">
+        <details open>
+          <summary>Vocês vendem atacado?</summary>
+          <p>Sim, trabalhamos com atacado e varejo. O atacado é a partir de 6 peças.</p>
+        </details>
+
+        <details>
+          <summary>Quais tamanhos?</summary>
+          <p>Trabalhamos com peças do 44 ao 50.</p>
+        </details>
+
+        <details>
+          <summary>Envia para todo Brasil?</summary>
+          <p>Sim, enviamos para todo o país. Enviamos pelos Correios, excursão e aéreo.</p>
+        </details>
+
+        <details>
+          <summary>Como funciona o atendimento?</summary>
+          <p>Você chama no WhatsApp, diz se a compra é para você (varejo) ou para revender (atacado) e recebe o catálogo com os preços. O pedido é feito ali mesmo, com a nossa equipe.</p>
+        </details>
+
+        <details>
+          <summary>Como são feitos os pagamentos?</summary>
+          <p>Aceitamos Pix, dinheiro ou cartão de crédito.</p>
+        </details>
+
+        <details>
+          <summary>Qual o prazo de entrega?</summary>
+          <p>1 dia útil após a confirmação do pagamento.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="container">
+      <div class="about-box">
+        <div class="about-stats">
+          <div class="stat">
+            <strong>7+</strong>
+            <span>Anos no mercado</span>
+          </div>
+          <div class="stat">
+            <strong>60 mil+</strong>
+            <span>Peças produzidas</span>
+          </div>
+          <div class="stat">
+            <strong>44 ao 50</strong>
+            <span>Tamanhos trabalhados</span>
+          </div>
+          <div class="stat">
+            <strong>Fortaleza</strong>
+            <span>Ceará • Brasil</span>
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <h2>Sobre a Dona G</h2>
+          <p>A Dona G nasceu da visão de negócio de enxergar uma necessidade real do mercado: oferecer <strong>jeans plus size de qualidade com preço acessível</strong>.</p>
+          <p>Percebendo a carência de peças bonitas, modernas e que realmente valorizassem as curvas da mulher plus, surgiu a Dona G, uma marca focada em vestir bem e elevar a autoestima feminina.</p>
+          <p>Somos uma marca de <strong>Fortaleza, Ceará</strong>, com mais de <strong>7 anos no mercado da moda</strong>. Ao longo dessa trajetória, já produzimos mais de <strong>60 mil peças</strong> para clientes de todo o Brasil.</p>
+          <p>Trabalhamos exclusivamente com <strong>jeans premium de primeira linha</strong>, unindo qualidade, conforto, estilo e modelagens que valorizam o corpo da mulher.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="final-cta">
+    <div class="container">
+      <h2>Fale agora com a Dona G</h2>
+      <p>Chame no WhatsApp e receba o catálogo com os preços de varejo e atacado. Atendimento rápido e direto com a nossa equipe.</p>
+      <div class="cta-row" style="justify-content:center;">
+        <a class="btn btn-primary" href="https://wa.me/5585991401034?text=Oi!%20Vi%20o%20an%C3%BAncio%20e%20quero%20conhecer%20os%20jeans%20da%20Dona%20G" target="_blank">Chamar no WhatsApp agora</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>Dona G • Jeans Plus Size Premium • Fortaleza - CE</p>
+      <div style="margin-top:12px; display:flex; gap:14px; justify-content:center; flex-wrap:wrap;">
+        <a href="https://www.instagram.com/donagjeans/" target="_blank" style="color:#fff; font-weight:700;">Instagram</a>
+        <span style="opacity:.6">|</span>
+        <a href="https://www.facebook.com/donagjeans?locale=pt_BR" target="_blank" style="color:#fff; font-weight:700;">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+
+
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '545584583837253');
+fbq('track', 'PageView');
+</script>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=545584583837253&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel Code -->
+
+<script>
+document.querySelectorAll('a[href*="wa.me"]').forEach(function(a){
+  a.addEventListener('click', function(){ fbq('track', 'Purchase'); });
+});
+</script>
+</body>
+</html>
